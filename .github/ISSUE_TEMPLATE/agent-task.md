@@ -1,0 +1,31 @@
+---
+name: Agent task
+about: A task for an agent session, picked up from the queue (see docs/agent-queue.md)
+title: ""
+---
+
+## Context
+
+<!-- Why this task exists. Background, links to related issues, docs, or code. -->
+
+## Task
+
+<!-- What the agent should do, concretely. One task per issue. If the task asks to measure timings or counts, name the method here: bash `SECONDS` arithmetic around the run, the tool's own summary line (e.g. cargo's `Finished 'test' profile ... in Xs`), suite counts via `grep -c`, totals via `cargo test ... -- --list`. Never assume `/usr/bin/time` — it is absent on the drainer host (exits 127). -->
+
+## Acceptance criteria
+
+<!-- The definition of done. Checkboxes the reviewer ticks at the PR.
+     When a criterion pins expected CLI output, express positions as relative
+     order or ranges ("tagline before usage", "within a few lines") — never
+     absolute line numbers, which drift on render changes. -->
+
+- [ ]
+- [ ]
+
+## Constraints
+
+<!-- Files in scope, files out of scope, commands to run, tests to add or keep green. -->
+
+## Out of scope
+
+<!-- What the agent must NOT do. -->
